@@ -1,0 +1,8 @@
+cook_ai_env/
+.env
+__pycache__/
+*.pyc
+.vscode/
+
+.streamlit/secrets.toml
+prompt.py
